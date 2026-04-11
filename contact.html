@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اتصل بنا — مدرسة الحلالفة</title>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .page-hero{background:linear-gradient(160deg,#0d2a5e,#1a4d8f,#1e6bb5);padding:7rem 2.5rem 4rem;text-align:center;color:white;}
+    .page-hero h1{font-family:'Amiri',serif;font-size:2.8rem;margin-bottom:.6rem;}
+    .page-hero p{opacity:.8;}
+    .contact-body{max-width:1100px;margin:0 auto;padding:4rem 2.5rem;}
+    .contact-layout{display:grid;grid-template-columns:1fr 1.5fr;gap:3rem;}
+    /* INFO SIDE */
+    .contact-info h3{font-size:1.1rem;font-weight:700;color:var(--primary);margin-bottom:1.5rem;}
+    .ci-item{display:flex;gap:14px;align-items:flex-start;margin-bottom:1.2rem;padding:1.1rem;background:white;border-radius:14px;border:1px solid var(--border);box-shadow:0 4px 16px rgba(26,77,143,.07);}
+    .ci-icon{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--primary),var(--primary-light));display:flex;align-items:center;justify-content:center;font-size:1.15rem;flex-shrink:0;}
+    .ci-label{font-size:.72rem;font-weight:700;color:var(--text-light);text-transform:uppercase;letter-spacing:.5px;margin-bottom:2px;}
+    .ci-val{font-size:.9rem;font-weight:600;color:var(--text-dark);}
+    /* MAP */
+    .map-box{width:100%;height:200px;background:linear-gradient(135deg,#e8f0fe,#c5d5f8);border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid var(--border);font-size:2.5rem;color:var(--primary);cursor:pointer;transition:all .25s;margin-top:1rem;box-shadow:0 4px 16px rgba(26,77,143,.08);}
+    .map-box p{font-size:.85rem;color:var(--primary);margin-top:8px;font-weight:600;}
+    .map-box:hover{background:linear-gradient(135deg,#d5e5fe,#b0c8f8);}
+    /* FORM */
+    .contact-form{background:white;border-radius:20px;padding:2.5rem;box-shadow:0 4px 24px rgba(26,77,143,.10);border:1px solid var(--border);}
+    .contact-form h3{font-size:1.1rem;font-weight:700;color:var(--primary);margin-bottom:1.5rem;}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+    .form-group{margin-bottom:1rem;}
+    .form-group label{display:block;font-size:.8rem;font-weight:700;color:var(--text-mid);margin-bottom:5px;}
+    .form-group input,.form-group select,.form-group textarea{width:100%;padding:11px 14px;border:1.5px solid var(--border);border-radius:10px;font-family:'Tajawal',sans-serif;font-size:.9rem;color:var(--text-dark);background:#fafbff;outline:none;transition:border-color .2s;direction:rtl;}
+    .form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--primary);background:white;}
+    .form-group textarea{resize:vertical;min-height:120px;}
+    .submit-btn{width:100%;background:linear-gradient(135deg,var(--primary),var(--primary-light));color:white;border:none;padding:13px;border-radius:12px;font-family:'Tajawal',sans-serif;font-size:.95rem;font-weight:700;cursor:pointer;transition:all .25s;margin-top:.5rem;}
+    .submit-btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(26,77,143,.35);}
+    .submit-btn:disabled{opacity:.6;cursor:not-allowed;transform:none;}
+    .alert-success{background:#f0fdf4;color:#27ae60;border:1px solid #bbf7d0;padding:12px 16px;border-radius:10px;margin-bottom:1rem;font-size:.88rem;font-weight:600;display:none;}
+    .alert-error  {background:#fef2f2;color:#c0392b;border:1px solid #fecaca;padding:12px 16px;border-radius:10px;margin-bottom:1rem;font-size:.88rem;font-weight:600;display:none;}
+    @media(max-width:900px){.contact-layout{grid-template-columns:1fr;}.form-row{grid-template-columns:1fr;}.page-hero h1{font-size:2rem;}}
+  </style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo"><div class="logo-icon">🌟</div><div class="logo-text"><strong>مدرسة الحلالفة الابتدائية</strong><span>École Primaire Elhalhalfa — رمز 722611</span></div></a>
+  <ul class="nav-links">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="index.html#apropos">من نحن</a></li>
+    <!--<li><a href="evenements.html">الأحداث</a></li>-->
+    <li><a href="index.html#calendrier">الرزنامة</a></li>
+    <!--<li><a href="espace-parent.html">فضاء الولي</a></li>-->
+    <li><a href="contact.html" style="background:var(--primary);color:white" class="nav-cta">اتصل بنا</a></li>
+  </ul>
+</nav>
+
+<div class="page-hero">
+  <h1>📞 اتصل بنا</h1>
+  <p>نحن هنا للإجابة على جميع استفساراتكم — لا تتردّدوا في التواصل معنا</p>
+</div>
+
+<div class="contact-body">
+  <div class="contact-layout">
+    <!-- INFO -->
+    <div class="contact-info">
+      <h3>معلومات الاتصال</h3>
+      <div class="ci-item"><div class="ci-icon">📍</div><div><div class="ci-label">العنوان</div><div class="ci-val">الحلالفة - معتمدية الحنشة - صفاقس</div></div></div>
+      <div class="ci-item"><div class="ci-icon">📞</div><div><div class="ci-label">الهاتف</div><div class="ci-val"><a href="tel:+21677123456" style="color:inherit;text-decoration:none"></a></div></div></div>
+      <div class="ci-item"><div class="ci-icon">📧</div><div><div class="ci-label">البريد الإلكتروني</div><div class="ci-val"><a href="/cdn-cgi/l/email-protection#dfbcb0b1abbebcab9fbabcb0b3baf2b1b0b5b0aab2f1abb1" style="color:inherit;text-decoration:none"><span class="__cf_email__" data-cfemail="86e5e9e8f2e7e5f2c6e3e5e9eae3abe8e9ece9f3eba8f2e8">[email&#160;protected]</span></a></div></div></div>
+      <div class="ci-item"><div class="ci-icon">⏰</div><div><div class="ci-label">ساعات الاستقبال</div><div class="ci-val">الإثنين — السبت: 8:00 — 16:00</div></div></div>
+      <div class="map-box" onclick="window.open('https://www.google.com/maps/place/%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9+%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A%D8%A9+%D8%A8%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%84%D9%81%D8%A9+%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%D8%A9%E2%80%AD/@35.2165111,10.7498587,18z/data=!4m14!1m7!3m6!1s0x1301e582c8928ab7:0x1920eda0653bb1e4!2z2KfZhNmF2K_Ysdiz2Kkg2KfZhNin2KjYqtiv2KfYptmK2Kkg2KjYp9mE2K3ZhNin2YTZgdipINin2YTYtNmF2KfZhNmK2Kk!8m2!3d35.2166959!4d10.7505017!16s%2Fg%2F11t7tsmxxv!3m5!1s0x1301e582c8928ab7:0x1920eda0653bb1e4!8m2!3d35.2166959!4d10.7505017!16s%2Fg%2F11t7tsmxxv?entry=ttu&g_ep=EgoyMDI2MDQwNy4wIKXMDSoASAFQAw%3D%3D','_blank')">
+        🗺️<p>عرض على خريطة Google</p>
+      </div>
+    </div>
+
+    <!-- FORM -->
+    <div class="contact-form">
+      <h3>📩 أرسلوا لنا رسالة</h3>
+      <div id="alert-success" class="alert-success">✅ تم إرسال رسالتكم بنجاح! سنردّ عليكم في أقرب وقت.</div>
+      <div id="alert-error"   class="alert-error"></div>
+      <div class="form-row">
+        <div class="form-group"><label>الاسم الكامل *</label><input type="text" id="c-nom" placeholder="اسمكم الكامل"></div>
+        <div class="form-group"><label>رقم الهاتف</label><input type="tel" id="c-tel" placeholder="+216 XX XXX XXX"></div>
+      </div>
+      <div class="form-group"><label>البريد الإلكتروني</label><input type="email" id="c-email" placeholder="email@example.com"></div>
+      <div class="form-group">
+        <label>موضوع الرسالة *</label>
+        <select id="c-sujet">
+          <option value="">اختر الموضوع</option>
+          <option value="التسجيل والقبول">التسجيل والقبول</option>
+          <option value="نتائج التلميذ">نتائج التلميذ</option>
+          <option value="الأنشطة المدرسية">الأنشطة المدرسية</option>
+          <option value="شكوى أو ملاحظة">شكوى أو ملاحظة</option>
+          <option value="استفسار عام">استفسار عام</option>
+        </select>
+      </div>
+      <div class="form-group"><label>نصّ الرسالة *</label><textarea id="c-msg" placeholder="اكتبوا رسالتكم هنا..."></textarea></div>
+      <button class="submit-btn" id="c-submit" onclick="sendContact()">📤 إرسال الرسالة</button>
+    </div>
+  </div>
+</div>
+
+<footer style="background:#0d1f42;color:white;padding:2rem;text-align:center;font-size:.85rem;opacity:.7;margin-top:2rem;">
+  © 2026 مدرسة الحلالفة الابتدائية — جميع الحقوق محفوظة 🇹🇳
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="api.js"></script>
+<script>
+async function sendContact() {
+  const nom   = document.getElementById('c-nom').value.trim();
+  const sujet = document.getElementById('c-sujet').value;
+  const msg   = document.getElementById('c-msg').value.trim();
+
+  if (!nom || !sujet || !msg) {
+    showErr('يرجى ملء الحقول الإلزامية (الاسم، الموضوع، الرسالة)');
+    return;
+  }
+  if (msg.length < 10) { showErr('الرسالة قصيرة جداً'); return; }
+
+  const btn = document.getElementById('c-submit');
+  btn.disabled = true;
+  btn.textContent = '⏳ جاري الإرسال...';
+
+  try {
+    await apiFetch('/contact.php', {
+      method: 'POST',
+      body: JSON.stringify({
+        nom,
+        telephone: document.getElementById('c-tel').value,
+        email:     document.getElementById('c-email').value,
+        sujet,
+        message:   msg,
+      }),
+    });
+    document.getElementById('alert-success').style.display = 'block';
+    document.getElementById('alert-error').style.display   = 'none';
+    ['c-nom','c-tel','c-email','c-msg'].forEach(id => document.getElementById(id).value = '');
+    document.getElementById('c-sujet').value = '';
+  } catch(e) {
+    showErr(e.message || 'حدث خطأ أثناء الإرسال');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = '📤 إرسال الرس

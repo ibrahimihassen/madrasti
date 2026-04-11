@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>المدرسة الابتدائية الحلالفة</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700;800&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Feuilles de style -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="clubs.css">
+</head>
+<body class="ann-active">
+
+  <!-- ===== ANNOUNCEMENT BANNER ===== -->
+  <div class="announcement-bar" id="annBar">
+    <!--<div>
+      <span class="ann-badge">📢 إعلان هام</span>
+      التسجيل للسنة الدراسية 2025-2026 مفتوح من 15 يونيو إلى 30 يونيو 2026 — راجعوا قسم الولي
+    </div>-->
+    <button class="ann-close" onclick="document.getElementById('annBar').style.display='none'; document.body.classList.remove('ann-active')">✕</button>
+  </div>
+
+  <!-- ===== TOAST ===== -->
+  <div class="toast" id="toast">✅ تم إرسال رسالتكم بنجاح!</div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav>
+    <a href="#accueil" class="nav-logo">
+      <div class="logo-icon">🌟</div>
+      <div class="logo-text">
+        <strong>المدرسة الابتدائية الحلالفة</strong>
+        <span>École Primaire Elhalhalfa — رمز 722611</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#accueil">الرئيسية</a></li>
+      <li><a href="#apropos">من نحن</a></li>
+      <li><a href="#vie-scolaire">الحياة المدرسية</a></li>
+      <!--<li><a href="evenements.html">الأحداث</a></li>-->
+      <li><a href="#calendrier">الرزنامة</a></li>
+      <li><a href="#contact">اتصل بنا</a></li>
+      <!--<li><a href="login.html" class="nav-login-btn">🔑 دخول</a></li>-->
+    </ul>
+  </nav>
+
+  <!-- ===== HERO / HOME ===== -->
+  <section id="accueil">
+    <div class="hero-bg-shapes"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge">🇹🇳 الحلالفة - معتمدية الحنشة - صفاقس ، تونس — رمز 722611</div>
+        <h1 class="hero-title">المدرسة الابتدائية<br><span>الحلالفة</span></h1>
+        <p class="hero-subtitle">
+          أهلاً بكم في المدرسة الابتدائية الحلالفة — تأسّست في 23 أكتوبر 1963.
+          نرحّب بكم في فضاء التعلّم والإبداع، نوفّر بيئة تربوية متكاملة تُعلّم وتُربّي وترعى.
+        </p>
+        <div class="hero-actions">
+          <a href="#apropos" class="btn-primary">📖 تعرّف علينا</a>
+          <a href="#contact" class="btn-outline">📞 تواصل معنا</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-card">
+            <div class="num">486</div>
+            <div class="label">تلميذ مسجّل</div>
+          </div>
+          <div class="stat-card">
+            <div class="num">24</div>
+            <div class="label">معلّم متخصّص</div>
+          </div>
+          <div class="stat-card">
+            <div class="num">1963</div>
+            <div class="label">سنة التأسيس</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="school-img-wrapper">
+          <img src="images/logo.jpg" alt="المدرسة الابتدائية الحلالفة" style="width:100%;height:260px;object-fit:contain;display:block;border-radius:22px;" loading="eager" onerror="this.parentNode.innerHTML='<div style=&quot;width:100%;height:260px;background:linear-gradient(135deg,#1e6bb5,#0d3b7a);display:flex;flex-direction:column;align-items:center;justify-content:center;color:rgba(255,255,255,.7);font-size:4.5rem;border-radius:22px;&quot;>🏫</div>'">
+        </div>
+        <div class="notice-card">
+          <div class="notice-icon">📅</div>
+          <div class="notice-content">
+            <strong>التسجيل مفتوح — موسم 2025/2026</strong>
+            <span>من 15 سبتمبر إلى 30 سبتمبر · تفضّلوا بمراجعة إدارة المدرسة</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWS ===== -->
+  <div style="background:white; padding:0 0 4rem;">
+    <div class="section-container" style="padding-top:3rem; padding-bottom:0;">
+      <div class="section-header">
+        <div class="section-tag">📰 آخر الأخبار</div>
+        <h2 class="section-title">أخبار <span>المدرسة</span></h2>
+        <div class="divider"></div>
+      </div>
+      <!--<div class="news-grid">
+        <div class="news-main">
+          <div class="news-img">🎉</div>
+          <div class="news-body">
+            <span class="news-tag">حدث</span>
+            <h3>مهرجان نهاية السنة الدراسية — احتفالية التفوّق والإبداع</h3>
+            <p>نظّمت مدرستنا احتفالية كبرى بمناسبة ختام الموسم الدراسي، حيث تُوِّج التلاميذ المتفوّقون وعُرضت أعمالهم الإبداعية من رسومات ومسرحيات وموسيقى.</p>
+            <div class="news-date">📅 10 يونيو 2026</div>
+          </div>
+        </div>
+        <div class="news-list">
+          <div class="news-item">
+            <div class="news-item-icon">🏆</div>
+            <div>
+              <h4>المدرسة تفوز بجائزة أفضل نادٍ بيئي</h4>
+              <span>📅 5 يونيو 2026</span>
+            </div>
+          </div>
+          <div class="news-item">
+            <div class="news-item-icon">✏️</div>
+            <div>
+              <h4>نتائج مسابقة الإملاء الجهوية — تهانينا للفائزين</h4>
+              <span>📅 28 مايو 2026</span>
+            </div>
+          </div>
+          <div class="news-item">
+            <div class="news-item-icon">🌍</div>
+            <div>
+              <h4>رحلة تربوية إلى المتحف الوطني للقيروان</h4>
+              <span>📅 15 مايو 2026</span>
+            </div>
+          </div>
+          <div class="news-item">
+            <div class="news-item-icon">📚</div>
+            <div>
+              <h4>ورشة القراءة الإبداعية — دعوة عامة للتلاميذ</h4>
+              <span>📅 2 مايو 2026</span>
+            </div>
+          </div>
+        </div>-->
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== DIRECTOR'S WORD ===== -->
+  <div style="background:linear-gradient(135deg,#f0f4ff,#e8efff); padding:3rem 0; border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+    <div style="max-width:800px;margin:0 auto;padding:0 2.5rem;text-align:center;">
+      <div style="width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--primary-light));margin:0 auto 1.2rem;display:flex;align-items:center;justify-content:center;font-size:2rem;box-shadow:0 6px 20px rgba(26,77,143,0.25);">👨‍💼</div>
+      <p style="font-family:'Amiri',serif;font-size:1.3rem;line-height:1.9;color:var(--text-dark);margin-bottom:1.2rem;">"أهلاً وسهلاً بكم في فضاء مدرسة الحلالفة الابتدائية. نحن هنا لا نعلّم فقط، بل نبني جيلاً واعياً متسلّحاً بالقيم والمعرفة والإبداع. طفلكم هو نجمنا وأولويّتنا، ونسعى معاً لمستقبل مشرق."</p>
+      <strong style="color:var(--primary);font-size:1rem;">مدير المدرسة الابتدائية الحلالفة</strong>
+      <p style="font-size:0.82rem;color:var(--text-light);margin-top:3px;">مدير المدرسة الابتدائية الحلالفة</p>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="apropos">
+    <div class="section-container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-img-box" style="padding:0;overflow:hidden;">
+            <img src="images/dr.jpg" alt="المدرسة الابتدائية الحلالفة" style="width:100%;height:100%;object-fit:cover;border-radius:22px;" loading="lazy" onerror="this.style.display='none'">
+            <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(0,0,0,0.55),transparent);height:80px;border-radius:0 0 22px 22px;pointer-events:none;"></div>
+          </div>
+          <div class="about-badge-float">
+            <div class="badge-num">62+</div>
+            <div class="badge-label">سنة من التميّز<br>التربوي</div>
+          </div>
+        </div>
+        <div class="about-info">
+          <div class="section-tag">🏫 من نحن</div>
+          <h2>نبذة عن <span style="color:var(--primary)">مدرستنا</span></h2>
+          <p>تأسّست المدرسة الابتدائية الحلالفة بتاريخ 23 أكتوبر 1963 وتحمل الرمز الرسمي 722611. على مدى أكثر من ستّة عقود، قدّمت المدرسة أجيالاً من الخرّيجين المتميّزين يُضيئون مسيرة تونس.</p>
+          <p>تضمّ مدرستنا 486 تلميذاً (255 ذكوراً و231 إناثاً) تحت إشراف 24 معلّماً متخصّصاً، في بيئة تربوية شاملة تُوازن بين العلم والقيم والإبداع.</p>
+          <div class="about-details">
+            <div class="detail-box">
+              <div class="d-label">تأسيس المدرسة</div>
+              <div class="d-val">🗓 23 أكتوبر 1963</div>
+            </div>
+            <div class="detail-box">
+              <div class="d-label">عدد التلاميذ</div>
+              <div class="d-val">👨‍🎓 486 تلميذ</div>
+            </div>
+            <div class="detail-box">
+              <div class="d-label">الطاقم التربوي</div>
+              <div class="d-val">👩‍🏫 24 معلّم</div>
+            </div>
+            <div class="detail-box">
+              <div class="d-label">الأقسام الدراسية</div>
+              <div class="d-val">🏛 14 قسم</div>
+            </div>
+          </div>
+          <ul class="vision-list">
+            <li>رؤيتنا: تعليم ذو جودة عالية في بيئة آمنة وراعية</li>
+            <li>تنمية مهارات التفكير النقدي والإبداعي</li>
+            <li>دمج التكنولوجيا في التعليم بأسلوب تدريجي</li>
+            <li>تعزيز القيم الوطنية والانتماء لتونس الحضارة</li>
+            <li>شراكة فعّالة بين المدرسة وأولياء الأمور</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TEAM ===== -->
+  <div style="background:var(--soft-bg);padding:4rem 0;">
+    <div class="section-container" style="padding-top:0;padding-bottom:0;">
+      <div class="section-header">
+        <div class="section-tag">👨‍🏫 طاقمنا</div>
+        <h2 class="section-title">منشطي  <span>النوادي</span></h2>
+<div class="divider"></div>
+
+<!-- 👨‍💼 Directeur -->
+<div class="director-wrapper">
+  <div class="team-card director-card">
+    <div class="team-avatar">👨‍💼</div>
+    <h4>بوبكر شراد</h4>
+    <span>المدير</span>
+  </div>
+</div>
+
+<!-- 👨‍🏫 Enseignants -->
+<div class="team-grid teachers-grid">
+  
+  <!-- 1 -->
+  <div class="team-card">
+    <div class="team-avatar" style="background:linear-gradient(135deg,#c0392b,#c0392bbb);color:white;">ن.ش</div>
+    <h4>ناهد الشرودي</h4>
+    <span>السينما والصورة</span>
+  </div>
+
+  <!-- 2 -->
+  <div class="team-card">
+    <div class="team-avatar" style="background:linear-gradient(135deg,#8e44ad,#8e44adbb);color:white;">ش.ب</div>
+    <h4>شيماء بن سليمان</h4>
+    <span>الكورال / أفلاطون / الإذاعة</span>
+  </div>
+
+  <!-- 3 -->
+  <div class="team-card">
+    <div class="team-avatar" style="background:linear-gradient(135deg,#1a4d8f,#1a4d8fbb);color:white;">إ.أ</div>
+    <h4>إيمان أسلم</h4>
+    <span>المسرح</span>
+  </div>
+
+  <!-- 4 -->
+  <div class="team-card">
+    <div class="team-avatar" style="background:linear-gradient(135deg,#16a085,#16a085bb);color:white;">خ.ز</div>
+    <h4>خليل الزناتي</h4>
+    <span>الروبوتيك</span>
+  </div>
+
+  <!-- 5 -->
+  <div class="team-card">
+    <div class="team-avatar" style="background:linear-gradient(135deg,#27ae60,#27ae60bb);color:white;">ل.أ</div>
+    <h4>ليلى الأحمر</h4>
+    <span>المطالعة</span>
+  </div>
+
+  <!-- 6 -->
+  <div class="team-card">
+    <div class="team-avatar" style="background:linear-gradient(135deg,#e8a020,#e8a020bb);color:white;">و.ع</div>
+    <h4>وداد عمري</h4>
+    <span>اليقظة الديمقراطية</span>
+  </div>
+
+  <!-- 7 -->
+  <div class="team-card">
+    <div class="team-avatar" style="background:linear-gradient(135deg,#2563c4,#2563c4bb);color:white;">م.ع</div>
+    <h4>مريم عامر</h4>
+    <span>البصمة البيئية</span>
+  </div>
+
+  <!-- 8 -->
+  <div class="team-card">
+    <div class="team-avatar" style="background:linear-gradient(135deg,#922b21,#922b21bb);color:white;">أ.ح</div>
+    <h4>أميرة حمودة</h4>
+    <span>الإذاعة المدرسية</span>
+  </div>
+</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SCHOOL LIFE ===== -->
+  <section id="vie-scolaire">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-tag">🎭 الحياة المدرسية</div>
+        <h2 class="section-title">أنشطة وفعاليات <span>مدرستنا</span></h2>
+        <p class="section-sub">نؤمن أنّ التعليم يتجاوز الفصل الدراسي — نوفّر بيئة غنية بالأنشطة الثقافية والرياضية والفنية</p>
+        <div class="divider"></div>
+      </div>
+      <!-- Clubs générés dynamiquement par clubs.js -->
+      <div class="activities-grid" id="clubs-grid">
+        <!-- Les cartes sont injectées par clubs.js -->
+      </div>
+
+      <!-- Gallery -->
+      <div class="section-header" style="margin-top:3.5rem;margin-bottom:1.5rem;">
+        <div class="section-tag">📸 معرض الصور</div>
+        <h2 class="section-title">لحظات <span>لا تُنسى</span></h2>
+        <div class="divider"></div>
+      </div>
+            <div class="gallery-grid">
+        <div class="gallery-item" style="padding:0;overflow:hidden;border-radius:14px;cursor:pointer;" onclick="openGalleryLightbox('images/cinema/cinema9.jpg','')">
+          <img src="images/cinema/cinema9.jpg" alt=" " loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;transition:transform .4s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" onerror="this.style.display='none'">
+        </div>
+        <div class="gallery-item" style="padding:0;overflow:hidden;border-radius:14px;cursor:pointer;" onclick="openGalleryLightbox('images/coral/coral1.jpg',' ')">
+          <img src="images/coral/coral1.jpg" alt="نادي الكورال" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;transition:transform .4s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" onerror="this.style.display='none'">
+        </div>
+        <div class="gallery-item" style="padding:0;overflow:hidden;border-radius:14px;cursor:pointer;" onclick="openGalleryLightbox('images/masrah/masrah1.jpg',' ')">
+          <img src="images/masrah/masrah1.jpg" alt="نادي الروبوتيك" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;transition:transform .4s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" onerror="this.style.display='none'">
+        </div>
+        <div class="gallery-item" style="padding:0;overflow:hidden;border-radius:14px;cursor:pointer;" onclick="openGalleryLightbox('images/robotic/robotic1.jpg',' ')">
+          <img src="images/robotic/robotic1.jpg" alt="نادي المطالعة" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;transition:transform .4s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" onerror="this.style.display='none'">
+        </div>
+        <div class="gallery-item" style="padding:0;overflow:hidden;border-radius:14px;cursor:pointer;" onclick="openGalleryLightbox('images/yakadha/yakadha1.jpg',' ')">
+          <img src="images/yakadha/yakadha1.jpg" alt="البصمة البيئية" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;transition:transform .4s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" onerror="this.style.display='none'">
+        </div>
+        <div class="gallery-item" style="padding:0;overflow:hidden;border-radius:14px;cursor:pointer;" onclick="openGalleryLightbox('images/kachafa/kachafa1.jpg',' ')">
+          <img src="images/kachafa/kachafa1.jpg" alt="الإذاعة المدرسية" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;transition:transform .4s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" onerror="this.style.display='none'">
+        </div>
+        <div class="gallery-item" style="padding:0;overflow:hidden;border-radius:14px;cursor:pointer;" onclick="openGalleryLightbox('images/kachafa/kachafa3.jpg',' ')">
+          <img src="images/kachafa/kachafa3.jpg" alt="السينما والصورة" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;transition:transform .4s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" onerror="this.style.display='none'">
+        </div>
+        <div class="gallery-item" style="padding:0;overflow:hidden;border-radius:14px;cursor:pointer;" onclick="openGalleryLightbox('images/kachafa/kachafa10.jpg',' ')">
+          <img src="images/kachafa/kachafa10.jpg" alt="نادي أفلاطون" loading="lazy" style="width:100%;height:130px;object-fit:cover;display:block;transition:transform .4s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" onerror="this.style.display='none'">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CALENDAR ===== -->
+  <section id="calendrier">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-tag">📅 الرزنامة</div>
+        <h2 class="section-title">التقويم <span>الدراسي</span></h2>
+        <p class="section-sub">رزنامة السنة الدراسية 2025/2026 — الامتحانات والعطل والمواعيد المهمة</p>
+        <div class="divider"></div>
+      </div>
+      <div class="calendar-layout">
+        <div class="calendar-left">
+          <h3>📆 الرزنامة الدراسية 2025/2026</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date"> الإثنين 15 سبتمبر 2025</div>
+              <h4>انطلاق الدراسة</h4>
+              <p>الدخول المدرسي للسنة الدراسية الجديدة</p>
+            </div>
+            <div class="timeline-item orange">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date"> 27 أكتوبر - 2 نوفمبر 2025.</div>
+              <h4>  عطلة نصف الثلاثي الأول</h4>
+              <!-- <p>امتحانات الثلاثي الأوّل لجميع المستويات</p> -->
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date"> 22 ديسمبر 2025 - 4 جانفي 2026</div>
+              <h4>عطلة الشتاء ورأس السنة</h4>
+              <!--<p>23 ديسمبر 2025 — 5 يناير 2026</p>-->
+            </div>
+            <div class="timeline-item orange">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date"> 2 - 8 فيفري 2026</div>
+              <h4>  عطلة نصف الثلاثي الثاني</h4>
+              <!--<p>امتحانات منتصف السنة — السداسي الأوّل</p>-->
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date"> 16 - 29 مارس 2026</div>
+              <h4> عطلة الربيع (وعيد الاستقلال/الفطر)</h4>
+              <!--<p>12 أبريل — 21 أبريل 2026</p>-->
+            </div>
+            <div class="timeline-item green">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date"> 30 جوان 2026</div>
+              <h4>  اختتام السنة الدراسية</h4>
+             <!-- <p>الامتحانات الإجمالية — 15 يونيو 2026</p>-->
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="schedule-card">
+            <h3>⏰ أوقات الدراسة</h3>
+            <div class="schedule-row">
+              <span class="day">الاثنين — الجمعة</span>
+              <span class="time">8:00 — 12:00</span>
+            </div>
+            <div class="schedule-row">
+              <span class="day">فترة الظهيرة</span>
+              <span class="time">13:00 — 17:00</span>
+            </div>
+            <div class="schedule-row">
+              <span class="day">السبت</span>
+              <span class="time">8:00 — 13:00</span>
+            </div>
+            <div class="schedule-row">
+              <span class="day">الأحد</span>
+              <span class="time" style="color:var(--accent)">عطلة</span>
+            </div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:0.8rem;">
+           <!-- <button class="download-btn" onclick="showToast('⬇️ جاري تحميل رزنامة السنة...')">
+              ⬇️ تحميل رزنامة السنة (PDF)
+            </button>
+            <button class="download-btn" style="background:linear-gradient(135deg,var(--secondary),#d49018)" onclick="showToast('⬇️ جاري تحميل مواعيد الامتحانات...')">
+              ⬇️ مواعيد الامتحانات (PDF)
+            </button>
+            <button class="download-btn" style="background:linear-gradient(135deg,var(--green),#1e8449)" onclick="showToast('⬇️ جاري تحميل الفروض...')">
+              ⬇️ تحميل الفروض والتمارين
+            </button>-->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-tag">📞 اتصل بنا</div>
+        <h2 class="section-title">تواصلوا <span>معنا</span></h2>
+        <p class="section-sub">نحن هنا للإجابة على جميع استفساراتكم — لا تترددوا في التواصل معنا</p>
+        <div class="divider"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>معلومات الاتصال</h3>
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div>
+              <div class="ci-label">العنوان</div>
+              <div class="ci-val">    الحلالفة - معتمدية الحنشة - صفاقس
+</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div>
+              <div class="ci-label">الهاتف</div>
+              <div class="ci-val">  864 267 53</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📧</div>
+            <div>
+              <div class="ci-label">البريد الإلكتروني</div>
+              <div class="ci-val"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="583b37362c393b2c183d3b37343d753d34363732372d35762c36">boubakercharad67@gmail.com</a></div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">⏰</div>
+            <div>
+              <div class="ci-label">ساعات الاستقبال</div>
+              <div class="ci-val">الإثنين — السبت: 8:00 — 16:00</div>
+            </div>
+          </div>
+          <div class="map-box" onclick="window.open('https://www.google.com/maps/place/%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9+%D8%A7%D9%84%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%D8%A6%D9%8A%D8%A9+%D8%A8%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%84%D9%81%D8%A9+%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%D8%A9%E2%80%AD/@35.2165111,10.7498587,18z/data=!4m14!1m7!3m6!1s0x1301e582c8928ab7:0x1920eda0653bb1e4!2z2KfZhNmF2K_Ysdiz2Kkg2KfZhNin2KjYqtiv2KfYptmK2Kkg2KjYp9mE2K3ZhNin2YTZgdipINin2YTYtNmF2KfZhNmK2Kk!8m2!3d35.2166959!4d10.7505017!16s%2Fg%2F11t7tsmxxv!3m5!1s0x1301e582c8928ab7:0x1920eda0653bb1e4!8m2!3d35.2166959!4d10.7505017!16s%2Fg%2F11t7tsmxxv?entry=ttu&g_ep=EgoyMDI2MDQwNy4wIKXMDSoASAFQAw%3D%3D','_blank')">
+            🗺️
+            <p>عرض الموقع على خريطة Google</p>
+          </div>
+        </div>
+        <div class="contact-form">
+          <h3>📩 أرسلوا لنا رسالة</h3>
+          <div class="cf-row">
+            <div class="form-group">
+              <label>الاسم الكامل</label>
+              <input type="text" placeholder="اسمكم الكامل">
+            </div>
+            <div class="form-group">
+              <label>رقم الهاتف</label>
+              <input type="tel" placeholder="+216 XX XXX XXX">
+            </div>
+          </div>
+          <div class="form-group">
+            <label>البريد الإلكتروني</label>
+            <input type="email" placeholder="email@example.com">
+          </div>
+          <div class="form-group">
+            <label>موضوع الرسالة</label>
+            <select>
+              <option value="">اختر الموضوع</option>
+              <option>التسجيل والقبول</option>
+              <option>نتائج التلميذ</option>
+              <option>الأنشطة المدرسية</option>
+              <option>شكوى أو ملاحظة</option>
+              <option>استفسار عام</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>نصّ الرسالة</label>
+            <textarea placeholder="اكتبوا رسالتكم هنا..."></textarea>
+          </div>
+          <button class="submit-btn-dark" onclick="showToast('✅ تم إرسال رسالتكم بنجاح! سنردّ عليكم في أقرب وقت')">
+            📤 إرسال الرسالة
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-name">🌟 المدرسة الابتدائية الحلالفة</div>
+          <p>نُعلّم، نُربّي، نُلهم — منذ 1963 في خدمة الجيل القادم من أبناء الحلالفة وتونس الحبيبة.</p>
+        </div>
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="#accueil">الرئيسية</a></li>
+            <li><a href="#apropos">من نحن</a></li>
+            <li><a href="#vie-scolaire">الحياة المدرسية</a></li>
+            <li><a href="#calendrier">الرزنامة</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>خدمات</h4>
+          <ul>
+            <!--<li><a href="evenements.html">الأحداث</a></li>-->
+            <li><a href="#calendrier">الرزنامة</a></li>
+            <li><a href="contact.html">اتصل بنا</a></li>
+           <!-- <li><a href="login.html">🔑 دخول الإدارة</a></li>-->
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>تواصل</h4>
+          <ul>
+            <li><a href="tel:+21677123456">📞 </a></li>
+           <!-- <li><a href="/cdn-cgi/l/email-protection#35565a5b415456417550565a59501850595b5a5f5a40581b415b">📧 راسلونا</a></li> -->
+            <li><a href="#contact">📍الحلالفة - معتمدية الحنشة - صفاقس
+</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 المدرسة الابتدائية الحلالفة — جميع الحقوق محفوظة</span>
+        <span class="tn-flag">🇹🇳 صُنع بكلّ حبّ لتونس</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="clubs.js"></script>
+  <script src="script.js"></script>
+  <script src="api.js"></script>
+  <script>
+  /* ============================================================
+     index.js inline — Charge les données réelles depuis le backend
+     ============================================================ */
+
+  document.addEventListener('DOMContentLoaded', async () => {
+    loadNewsFromAPI();
+    loadRecentEventsFromAPI();
+    updateNavLinks();
+  });
+
+  /* --- Mise à jour des liens de navigation --- */
+  function updateNavLinks() {
+    const nav = document.querySelector('.nav-links');
+    if (!nav) return;
+    nav.innerHTML = `
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="index.html#apropos">من نحن</a></li>
+      <li><a href="index.html#vie-scolaire">الحياة المدرسية</a></li>
+      <!-- <li><a href="evenements.html">الأحداث</a></li> -->
+      <li><a href="index.html#calendrier">الرزنامة</a></li>
+      <li><a href="contact.html">اتصل بنا</a></li>
+      <!-- <li><a href="login.html" class="nav-login-btn">🔑 دخول</a></li> -->
+    `;
+  }
+
+  /* --- Charger les actualités depuis /api/news.php --- */
+  async function loadNewsFromAPI() {
+    try {
+      const news = await apiFetch('/news.php?limit=4');
+      if (!news || !news.length) return; // garder le contenu statique
+
+      const listEl = document.querySelector('.news-list');
+      if (!listEl) return;
+      listEl.innerHTML = news.slice(0, 4).map(n => `
+        <div class="news-item" style="cursor:default">
+          <div class="news-item-icon">${newsTypeIcon(n.type_news)}</div>
+          <div>
+            <h4>${n.titre}</h4>
+            <span>📅 ${formatDate(n.created_at)}</span>
+          </div>
+        </div>
+      `).join('');
+
+      // Actualité principale (premier épinglé ou premier)
+      const main = news.find(n => n.epingle) || news[0];
+      if (main) {
+        const mainEl = document.querySelector('.news-main .news-body h3');
+        const mainP  = document.querySelector('.news-main .news-body p');
+        const mainD  = document.querySelector('.news-main .news-date');
+        if (mainEl) mainEl.textContent = main.titre;
+        if (mainP  && main.contenu) mainP.textContent = main.contenu.substring(0, 200) + (main.contenu.length > 200 ? '...' : '');
+        if (mainD) mainD.textContent = '📅 ' + formatDate(main.created_at);
+      }
+    } catch {
+      // En cas d'erreur : garder le contenu statique existant
+    }
+  }
+
+  /* --- Charger les événements récents --- */
+  async function loadRecentEventsFromAPI() {
+    try {
+      const events = await Events.list({ limit: 3 });
+      if (!events || !events.length) return;
+
+      // Mettre à jour les stats du hero
+      const statCards = document.querySelectorAll('.stat-card');
+      if (statCards.length >= 1) {
+        // Les stats restent statiques (membres, profs, année)
+      }
+
+      // Ajouter un mini-bandeau "Prochains événements" sous le hero
+      const heroSection = document.getElementById('accueil');
+      if (heroSection && !document.getElementById('events-ticker')) {
+        const ticker = document.createElement('div');
+        ticker.id = 'events-ticker';
+        ticker.style.cssText = 'background:rgba(0,0,0,.25);backdrop-filter:blur(8px);padding:.7rem 2.5rem;display:flex;align-items:center;gap:1rem;overflow-x:auto;';
+        ticker.innerHTML = `
+          <span style="color:var(--secondary);font-weight:700;font-size:.8rem;white-space:nowrap">📅 آخر الأحداث :</span>
+          ${events.map(e => `
+            <a href="evenements.html" style="background:rgba(255,255,255,.15);color:white;padding:4px 14px;border-radius:20px;font-size:.78rem;font-weight:600;text-decoration:none;white-space:nowrap;border:1px solid rgba(255,255,255,.2);">
+              ${typeEmoji(e.type_event)} ${e.titre} — ${formatDate(e.date_debut)}
+            </a>
+          `).join('')}
+          <a href="evenements.html" style="color:var(--secondary);font-size:.78rem;font-weight:700;text-decoration:none;white-space:nowrap;margin-right:auto">عرض الكل ←</a>
+        `;
+        heroSection.appendChild(ticker);
+      }
+    } catch {
+      // Silencieux
+    }
+  }
+
+  /* --- Helpers --- */
+
+  function openGalleryLightbox(url, label) {
+    const lb = document.createElement('div');
+    lb.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;animation:fadeIn .2s ease;';
+    const img = document.createElement('img');
+    img.src = url; img.alt = label;
+    img.style.cssText = 'max-width:90vw;max-height:80vh;border-radius:12px;object-fit:contain;';
+    const cap = document.createElement('p');
+    cap.textContent = label;
+    cap.style.cssText = "color:rgba(255,255,255,.8);font-family:'Tajawal',sans-serif;font-size:.95rem;";
+    const btn = document.createElement('button');
+    btn.textContent = '✕';
+    btn.style.cssText = 'position:absolute;top:1.5rem;right:1.5rem;background:none;border:none;color:white;font-size:2rem;cursor:pointer;';
+    btn.onclick = () => lb.remove();
+    lb.appendChild(btn); lb.appendChild(img); lb.appendChild(cap);
+    lb.onclick = e => { if(e.target===lb) lb.remove(); };
+    document.body.appendChild(lb);
+  }
+  function newsTypeIcon(type) {
+    return {info:'📰', annonce:'📢', alerte:'🚨', resultat:'🏆'}[type] || '📰';
+  }
+  function typeEmoji(type) {
+    return {exposition:'🖼',sport:'⚽',concert:'🎵',competition:'🏆',voyage:'🌍',atelier:'✏️',ceremonie:'🎉',autre:'📅'}[type] || '📅';
+  }
+  </script>
+
+</body>
+</html>
