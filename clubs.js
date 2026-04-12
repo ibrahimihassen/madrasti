@@ -67,11 +67,24 @@ const clubsData = {
       { url: './images/cinema/cinema7.jpg', legende: ' ' },
       { url: './images/cinema/cinema8.jpg', legende: ' ' },
       { url: './images/cinema/cinema9.jpg', legende: ' ' },
+      { url: './images/cinema/cinema10.jpg', legende: ' ' },
+      { url: './images/cinema/cinema11.jpg', legende: ' ' },
+      { url: './images/cinema/cinema12.jpg', legende: ' ' },
+      { url: './images/cinema/cinema13.jpg', legende: ' ' },
+      { url: './images/cinema/cinema14.jpg', legende: ' ' },
+      { url: './images/cinema/cinema15.jpg', legende: ' ' },
+      { url: './images/cinema/cinema16.jpg', legende: ' ' },
+      { url: './images/cinema/cinema17.jpg', legende: ' ' },
+      { url: './images/cinema/cinema18.jpg', legende: ' ' },
+      { url: './images/cinema/cinema19.jpg', legende: ' ' },
+      { url: './images/cinema/cinema20.jpg', legende: ' ' },
+      { url: './images/cinema/cinema21.jpg', legende: ' ' },
+      { url: './images/cinema/cinema22.jpg', legende: ' ' },
     ],
     videos: [
-      { titre: 'بطاقة طبيب',src: './videos/cinema/video1.mp4'},
+      /*{ titre: 'بطاقة طبيب',src: './videos/cinema/video1.mp4'},
       { titre: ' الفيلم المتوج بجائزة أحسن سيناريو في المسابقة السنوية بمشاركة المدرسة الإبتدائية بألحلالفة',src: './videos/cinema/video2.mp4'},
-      { titre: '',src: './videos/cinema/video3.mp4'},
+      { titre: '',src: 'https://www.youtube.com/watch?v=JbEKnkVcB6w'},*/
       
     ]
   },
@@ -279,10 +292,9 @@ const clubsData = {
       }
     */],
     photos: [
-      { url: 'https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400&q=75', legende: 'ركن المطالعة' },
-      { url: 'https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=400&q=75', legende: 'جلسة قراءة' },
-      { url: 'https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=400&q=75', legende: 'مكتبة المدرسة' },
-      { url: 'https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=400&q=75', legende: 'نقاش الكتب' },
+      { url: 'images/lecture/lecture1.jpg', legende: ' ' },
+      { url: 'images/lecture/lecture2.jpg', legende: ' ' },
+      { url: 'images/lecture/lecture3.jpg', legende: ' ' },
     ],
     videos: [
      // { titre: 'زيارة المكتبة الوطنية', duree: '5:00', emoji: '📚', bg: 'linear-gradient(135deg,#1e8449,#27ae60)' },
@@ -363,10 +375,10 @@ const clubsData = {
       }
     */],
     photos: [
-      { url: 'https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=400&q=75', legende: 'جلسة فلسفية' },
+     /* { url: 'https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=400&q=75', legende: 'جلسة فلسفية' },
       { url: 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=400&q=75', legende: 'نقاش الأفكار' },
       { url: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&q=75', legende: 'فلسفة الأطفال' },
-    ],
+    */],
     videos: [
     //  { titre: 'جلسة أفلاطون — ما العدالة؟', duree: '7:30', emoji: '🧠', bg: 'linear-gradient(135deg,#1a4d8f,#2563c4)' },
     ]
@@ -411,12 +423,12 @@ const clubsData = {
       }
    */ ],
     photos: [
-      { url: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=400&q=75', legende: 'حملة التشجير' },
+     /* { url: 'https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=400&q=75', legende: 'حملة التشجير' },
       { url: 'https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=400&q=75', legende: 'إعادة التدوير' },
       { url: 'https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=400&q=75', legende: 'الحديقة المدرسية' },
       { url: 'https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?w=400&q=75', legende: 'جائزة البيئة' },
       { url: 'https://images.unsplash.com/photo-1593113598332-cd288d649433?w=400&q=75', legende: 'تطوع بيئي' },
-    ],
+    */],
     videos: [
     /*  { titre: 'حملة التشجير — 50 شجرة', duree: '3:30', emoji: '🌿', bg: 'linear-gradient(135deg,#196f3d,#1e8449)' },
       { titre: 'تسلّم جائزة أفضل نادٍ بيئي', duree: '2:15', emoji: '🏆', bg: 'linear-gradient(135deg,#1e8449,#27ae60)' },
@@ -462,11 +474,11 @@ const clubsData = {
       }
   */  ],
     photos: [
-      { url: 'https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=400&q=75', legende: 'ركن الإذاعة' },
+     /* { url: 'https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=400&q=75', legende: 'ركن الإذاعة' },
       { url: 'https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=400&q=75', legende: 'بث مباشر' },
       { url: 'https://images.unsplash.com/photo-1509343256512-d77a5cb3791b?w=400&q=75', legende: 'إعداد البرامج' },
       { url: 'https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=400&q=75', legende: 'تقنيات الصوت' },
-    ],
+    */],
     videos: [
     /*  { titre: 'الإذاعة الصباحية — عيد الاستقلال', duree: '12:00', emoji: '📻', bg: 'linear-gradient(135deg,#7b241c,#922b21)' },
       { titre: 'كواليس الإذاعة المدرسية', duree: '4:45', emoji: '🎙️', bg: 'linear-gradient(135deg,#922b21,#c0392b)' },
@@ -618,9 +630,18 @@ function openClubModal(clubKey) {
     ${club.videos.map((vid, i) => `
       <div class="video-card" style="animation-delay:${i*0.1}s">
         
-        <video width="100%" controls style="border-radius:12px;">
-          <source src="${vid.src}" type="video/mp4">
-        </video>
+        ${vid.src.includes("youtube.com") || vid.src.includes("youtu.be") ? `
+  <iframe width="100%" height="250"
+    src="https://www.youtube.com/embed/${getYoutubeId(vid.src)}"
+    frameborder="0"
+    allowfullscreen
+    style="border-radius:12px;">
+  </iframe>
+` : `
+  <video width="100%" controls style="border-radius:12px;">
+    <source src="${vid.src}" type="video/mp4">
+  </video>
+`}
 
         <div class="video-info">
           <h4>${vid.titre}</h4>
@@ -734,6 +755,12 @@ function openImgLightbox(url, legende) {
 }
 
 function playVideo(titre) { showToast('▶️ ' + titre); }
+
+function getYoutubeId(url) {
+  const regExp = /(?:youtube\.com\/watch\?v=|youtu\.be\/)([^&]+)/;
+  const match = url.match(regExp);
+  return match ? match[1] : "";
+}
 
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeClubModal(); });
 document.addEventListener('DOMContentLoaded', renderClubs);
